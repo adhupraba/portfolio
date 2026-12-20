@@ -1,0 +1,15 @@
+{
+  "name": "Adharsh Prabaharan — Field Notes",
+  "short_name": "Adharsh Prabaharan",
+  "description": "The portfolio of Adharsh Prabaharan, a full-stack software engineer in Chennai.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0e0f0c",
+  "theme_color": "#0e0f0c",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
